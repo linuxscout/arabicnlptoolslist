@@ -4,6 +4,8 @@
 
 ### Text normalization and cleaning
 - [araclean](https://github.com/MhdMartini/araclean) — Offset-preserving Arabic text normalization and cleaning for Python. [Documentation](https://mhdmartini.github.io/araclean/latest/guides/offset-preserving/).
+- [shamy-huruf](https://github.com/omarelshamy25x/shamy-huruf) — Arabic spelling folding and search keys: hamza forms, alef maqsura, ta marbuta, ligatures, diacritics and tatweel. Pure Python, on PyPI. [Documentation](https://omarelshamy25x.github.io/shamy/).
+- [shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) — Arabic normalization, Arabizi (Latin chat Arabic) to Arabic script, and a dialect classifier baseline. Pure Python, on PyPI. [Documentation](https://omarelshamy25x.github.io/shamy/).
 
 ### Stemming
 - [Tashaphyne Light Stemmer](https://pypi.org/project/Tashaphyne/) Tashaphyne Light Stemmer
