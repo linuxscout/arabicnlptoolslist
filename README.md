@@ -64,6 +64,7 @@
 
 ### Numbers to Words
 - [Tafqit](https://github.com/MohsenAlyafei/tafqit): Tafqeet of Arabic Number to Word تحويل الأرقام إلى ما يقابلها كتابة باللغة العربية
+- [@kirnu/arabic-core](https://github.com/getkirnu/arabic-core): JavaScript/TypeScript library that writes numbers (with gender and case options) and currency amounts in Arabic words (tafqit). MIT license.
 
 ### Poetry
 
